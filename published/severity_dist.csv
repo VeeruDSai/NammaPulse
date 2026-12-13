@@ -1,0 +1,30 @@
+corridor_name,severity,count
+Electronic City Phase 1,Moderate,3621
+Electronic City Phase 1,Heavy,2379
+Electronic City Phase 1,Smooth,278
+Electronic City Phase 1,Gridlock,202
+Hebbal Flyover,Heavy,3080
+Hebbal Flyover,Moderate,2607
+Hebbal Flyover,Gridlock,788
+Hebbal Flyover,Smooth,5
+ITPL Whitefield,Moderate,3238
+ITPL Whitefield,Heavy,2708
+ITPL Whitefield,Gridlock,520
+ITPL Whitefield,Smooth,14
+Jayanagar 4th Block,Moderate,3643
+Jayanagar 4th Block,Heavy,2407
+Jayanagar 4th Block,Gridlock,282
+Jayanagar 4th Block,Smooth,148
+KR Puram Hanging Bridge,Heavy,3893
+KR Puram Hanging Bridge,Moderate,1389
+KR Puram Hanging Bridge,Gridlock,1198
+ORR Marathahalli,Heavy,3643
+ORR Marathahalli,Moderate,1743
+ORR Marathahalli,Gridlock,1094
+Peenya Industrial Area,Moderate,3434
+Peenya Industrial Area,Heavy,2595
+Peenya Industrial Area,Gridlock,421
+Peenya Industrial Area,Smooth,30
+Silk Board Junction,Heavy,4114
+Silk Board Junction,Gridlock,1454
+Silk Board Junction,Moderate,912

@@ -1,0 +1,9 @@
+corridor_id,corridor_name,lat,lon,avg_speed_kmph,min_speed_kmph,max_speed_kmph,avg_congestion_idx,gridlock_alerts,total_readings
+BLR-01,Silk Board Junction,12.9177,77.6238,14.39,4.0,30.32,71.2,1454,6480
+BLR-08,KR Puram Hanging Bridge,13.0012,77.696,15.23,4.0,31.54,69.5,1198,6480
+BLR-03,ORR Marathahalli,12.9569,77.7011,15.94,4.0,31.7,68.1,1094,6480
+BLR-02,Hebbal Flyover,13.0354,77.5988,17.55,4.0,33.83,64.9,788,6480
+BLR-04,ITPL Whitefield,12.9855,77.7369,19.15,4.0,34.87,61.7,520,6480
+BLR-06,Peenya Industrial Area,13.0285,77.5197,19.9,4.0,34.57,60.2,421,6480
+BLR-07,Jayanagar 4th Block,12.9299,77.5824,21.49,4.0,40.49,57.0,282,6480
+BLR-05,Electronic City Phase 1,12.8452,77.6602,22.29,4.0,38.14,55.4,202,6480
